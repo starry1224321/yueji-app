@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/yueji-app/sw.js', { scope: '/yueji-app/' })})}
